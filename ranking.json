@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T00:17:02.633134+00:00",
+  "generatedAt": "2026-12-02T09:19:17.302826+00:00",
   "provider": "Yahoo Finance via yfinance",
   "methodology": "Pontuações heurísticas próprias; não são recomendação. Universo limitado à lista configurada.",
   "quality": [
@@ -8,17 +8,17 @@
       "name": "NVIDIA",
       "market": "EUA",
       "tvSymbol": "NASDAQ:NVDA",
-      "price": 152.55,
+      "price": 156.67,
       "currency": "USD",
       "qualityScore": 45.0,
-      "opportunityScore": 69.6,
-      "forwardPE": 9.2,
-      "momentum6m": -31.4,
+      "opportunityScore": 71.2,
+      "forwardPE": 9.4,
+      "momentum6m": -26.9,
       "reasons": [
         "ROE 117.4%",
         "margem líquida 62.5%",
         "dívida/patrimônio 14",
-        "P/L 9.2"
+        "P/L 9.4"
       ],
       "sector": "Technology"
     },
@@ -27,17 +27,17 @@
       "name": "Exxon Mobil",
       "market": "EUA",
       "tvSymbol": "NYSE:XOM",
-      "price": 161.5,
+      "price": 162.11,
       "currency": "USD",
       "qualityScore": 42.1,
-      "opportunityScore": 81.6,
-      "forwardPE": 12.9,
-      "momentum6m": 9.4,
+      "opportunityScore": 81.1,
+      "forwardPE": 13.0,
+      "momentum6m": 7.6,
       "reasons": [
         "ROE 15.5%",
         "margem líquida 10.5%",
         "dívida/patrimônio 13",
-        "P/L 12.9"
+        "P/L 13.0"
       ],
       "sector": "Energy"
     },
@@ -46,17 +46,17 @@
       "name": "Broadcom",
       "market": "EUA",
       "tvSymbol": "NASDAQ:AVGO",
-      "price": 324.3,
+      "price": 341.86,
       "currency": "USD",
       "qualityScore": 41.7,
-      "opportunityScore": 75.0,
-      "forwardPE": 16.8,
-      "momentum6m": -32.4,
+      "opportunityScore": 76.9,
+      "forwardPE": 17.7,
+      "momentum6m": -28.4,
       "reasons": [
         "ROE 44.2%",
         "margem líquida 42.9%",
         "dívida/patrimônio 60",
-        "P/L 16.8"
+        "P/L 17.7"
       ],
       "sector": "Technology"
     },
@@ -65,17 +65,17 @@
       "name": "Meta Platforms",
       "market": "EUA",
       "tvSymbol": "NASDAQ:META",
-      "price": 633.47,
+      "price": 647.97,
       "currency": "USD",
       "qualityScore": 40.5,
-      "opportunityScore": 83.0,
-      "forwardPE": 17.8,
-      "momentum6m": 6.2,
+      "opportunityScore": 82.4,
+      "forwardPE": 18.2,
+      "momentum6m": 4.2,
       "reasons": [
         "ROE 32.3%",
         "margem líquida 31.1%",
         "dívida/patrimônio 42",
-        "P/L 17.8"
+        "P/L 18.2"
       ],
       "sector": "Communication Services"
     }
@@ -86,17 +86,17 @@
       "name": "Fleury",
       "market": "Brasil",
       "tvSymbol": "BMFBOVESPA:FLRY3",
-      "price": 24.08,
+      "price": 23.8,
       "currency": "BRL",
       "qualityScore": 34.6,
-      "opportunityScore": 87.2,
-      "forwardPE": 14.1,
-      "momentum6m": 60.7,
+      "opportunityScore": 87.1,
+      "forwardPE": 13.9,
+      "momentum6m": 58.7,
       "reasons": [
         "ROE 14.0%",
         "margem líquida 8.6%",
         "dívida/patrimônio 115",
-        "P/L 14.1"
+        "P/L 13.9"
       ],
       "sector": "Healthcare"
     },
@@ -105,17 +105,17 @@
       "name": "Visa",
       "market": "EUA",
       "tvSymbol": "NYSE:V",
-      "price": 428.75,
+      "price": 424.97,
       "currency": "USD",
       "qualityScore": 36.6,
-      "opportunityScore": 80.3,
-      "forwardPE": 25.0,
-      "momentum6m": 35.6,
+      "opportunityScore": 80.7,
+      "forwardPE": 24.8,
+      "momentum6m": 36.5,
       "reasons": [
         "ROE 63.5%",
         "margem líquida 51.2%",
         "dívida/patrimônio 64",
-        "P/L 25.0"
+        "P/L 24.8"
       ],
       "sector": "Financial Services"
     }
