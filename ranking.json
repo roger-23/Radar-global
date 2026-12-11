@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T01:40:36.723192+00:00",
+  "generatedAt": "2026-12-11T04:37:30.794109+00:00",
   "provider": "Yahoo Finance via yfinance",
   "methodology": "Pontuações heurísticas próprias; não são recomendação. Universo limitado à lista configurada.",
   "quality": [
@@ -8,17 +8,36 @@
       "name": "NVIDIA",
       "market": "EUA",
       "tvSymbol": "NASDAQ:NVDA",
-      "price": NaN,
+      "price": 125.57,
       "currency": "USD",
       "qualityScore": 45.0,
-      "opportunityScore": 91.0,
-      "forwardPE": 8.0,
-      "momentum6m": NaN,
+      "opportunityScore": 66.1,
+      "forwardPE": 7.5,
+      "momentum6m": -38.6,
       "reasons": [
         "ROE 117.4%",
         "margem líquida 62.5%",
         "dívida/patrimônio 14",
-        "P/L 8.0"
+        "P/L 7.5"
+      ],
+      "sector": "Technology"
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom",
+      "market": "EUA",
+      "tvSymbol": "NASDAQ:AVGO",
+      "price": 322.66,
+      "currency": "USD",
+      "qualityScore": 42.2,
+      "opportunityScore": 80.3,
+      "forwardPE": 16.7,
+      "momentum6m": -15.3,
+      "reasons": [
+        "ROE 46.9%",
+        "margem líquida 42.7%",
+        "dívida/patrimônio 51",
+        "P/L 16.7"
       ],
       "sector": "Technology"
     },
@@ -27,50 +46,31 @@
       "name": "Exxon Mobil",
       "market": "EUA",
       "tvSymbol": "NYSE:XOM",
-      "price": NaN,
+      "price": 161.01,
       "currency": "USD",
       "qualityScore": 42.1,
-      "opportunityScore": 91.4,
-      "forwardPE": 13.2,
-      "momentum6m": NaN,
+      "opportunityScore": 82.2,
+      "forwardPE": 13.0,
+      "momentum6m": 10.9,
       "reasons": [
         "ROE 15.5%",
         "margem líquida 10.5%",
         "dívida/patrimônio 13",
-        "P/L 13.2"
+        "P/L 13.0"
       ],
       "sector": "Energy"
-    },
-    {
-      "ticker": "AVGO",
-      "name": "Broadcom",
-      "market": "EUA",
-      "tvSymbol": "NASDAQ:AVGO",
-      "price": NaN,
-      "currency": "USD",
-      "qualityScore": 41.7,
-      "opportunityScore": 97.3,
-      "forwardPE": 16.4,
-      "momentum6m": NaN,
-      "reasons": [
-        "ROE 44.2%",
-        "margem líquida 42.9%",
-        "dívida/patrimônio 60",
-        "P/L 16.4"
-      ],
-      "sector": "Technology"
     },
     {
       "ticker": "META",
       "name": "Meta Platforms",
       "market": "EUA",
       "tvSymbol": "NASDAQ:META",
-      "price": NaN,
+      "price": 649.34,
       "currency": "USD",
       "qualityScore": 40.5,
-      "opportunityScore": 93.5,
+      "opportunityScore": 85.6,
       "forwardPE": 18.3,
-      "momentum6m": NaN,
+      "momentum6m": 14.7,
       "reasons": [
         "ROE 32.3%",
         "margem líquida 31.1%",
@@ -82,25 +82,6 @@
   ],
   "opportunities": [
     {
-      "ticker": "MSFT",
-      "name": "Microsoft",
-      "market": "EUA",
-      "tvSymbol": "NASDAQ:MSFT",
-      "price": NaN,
-      "currency": "USD",
-      "qualityScore": 39.3,
-      "opportunityScore": 88.9,
-      "forwardPE": 18.9,
-      "momentum6m": NaN,
-      "reasons": [
-        "ROE 34.2%",
-        "margem líquida 41.2%",
-        "dívida/patrimônio 28",
-        "P/L 18.9"
-      ],
-      "sector": "Technology"
-    },
-    {
       "ticker": "FLRY3",
       "name": "Fleury",
       "market": "Brasil",
@@ -108,16 +89,35 @@
       "price": 21.92,
       "currency": "BRL",
       "qualityScore": 34.6,
-      "opportunityScore": 86.4,
-      "forwardPE": 12.9,
+      "opportunityScore": 86.0,
+      "forwardPE": 12.5,
       "momentum6m": 49.8,
       "reasons": [
         "ROE 14.0%",
         "margem líquida 8.6%",
         "dívida/patrimônio 115",
-        "P/L 12.9"
+        "P/L 12.5"
       ],
       "sector": "Healthcare"
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "market": "EUA",
+      "tvSymbol": "NASDAQ:MSFT",
+      "price": 441.6,
+      "currency": "USD",
+      "qualityScore": 39.3,
+      "opportunityScore": 81.1,
+      "forwardPE": 18.2,
+      "momentum6m": 13.4,
+      "reasons": [
+        "ROE 34.2%",
+        "margem líquida 41.2%",
+        "dívida/patrimônio 28",
+        "P/L 18.2"
+      ],
+      "sector": "Technology"
     }
   ],
   "coverage": {
