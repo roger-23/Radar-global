@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T18:56:27.614869+00:00",
+  "generatedAt": "2027-01-01T18:58:29.516874+00:00",
   "provider": "Yahoo Finance via yfinance",
   "methodology": "Pontuações heurísticas próprias; não são recomendação. Universo limitado à lista configurada.",
   "quality": [
@@ -8,12 +8,12 @@
       "name": "NVIDIA",
       "market": "EUA",
       "tvSymbol": "NASDAQ:NVDA",
-      "price": 134.12,
+      "price": 134.85,
       "currency": "USD",
       "qualityScore": 45.0,
-      "opportunityScore": 68.8,
+      "opportunityScore": 68.9,
       "forwardPE": 8.1,
-      "momentum6m": -31.2,
+      "momentum6m": -30.9,
       "reasons": [
         "ROE 117.4%",
         "margem líquida 62.5%",
@@ -27,17 +27,17 @@
       "name": "Broadcom",
       "market": "EUA",
       "tvSymbol": "NASDAQ:AVGO",
-      "price": 386.55,
+      "price": 386.85,
       "currency": "USD",
       "qualityScore": 42.1,
       "opportunityScore": 83.1,
-      "forwardPE": 12.5,
+      "forwardPE": 12.6,
       "momentum6m": 3.8,
       "reasons": [
         "ROE 46.9%",
         "margem líquida 42.7%",
         "dívida/patrimônio 52",
-        "P/L 12.5"
+        "P/L 12.6"
       ],
       "sector": "Technology"
     },
@@ -46,12 +46,12 @@
       "name": "Exxon Mobil",
       "market": "EUA",
       "tvSymbol": "NYSE:XOM",
-      "price": 162.77,
+      "price": 163.73,
       "currency": "USD",
       "qualityScore": 42.1,
-      "opportunityScore": 85.6,
+      "opportunityScore": 85.8,
       "forwardPE": 13.4,
-      "momentum6m": 20.8,
+      "momentum6m": 21.5,
       "reasons": [
         "ROE 15.5%",
         "margem líquida 10.5%",
@@ -65,17 +65,17 @@
       "name": "Meta Platforms",
       "market": "EUA",
       "tvSymbol": "NASDAQ:META",
-      "price": 696.76,
+      "price": 703.13,
       "currency": "USD",
       "qualityScore": 40.5,
-      "opportunityScore": 85.1,
-      "forwardPE": 19.6,
-      "momentum6m": 16.3,
+      "opportunityScore": 85.3,
+      "forwardPE": 19.8,
+      "momentum6m": 17.3,
       "reasons": [
         "ROE 32.3%",
         "margem líquida 31.1%",
         "dívida/patrimônio 42",
-        "P/L 19.6"
+        "P/L 19.8"
       ],
       "sector": "Communication Services"
     }
@@ -105,17 +105,17 @@
       "name": "Microsoft",
       "market": "EUA",
       "tvSymbol": "NASDAQ:MSFT",
-      "price": 454.99,
+      "price": 457.31,
       "currency": "USD",
       "qualityScore": 39.3,
-      "opportunityScore": 82.2,
-      "forwardPE": 18.8,
-      "momentum6m": 18.1,
+      "opportunityScore": 82.3,
+      "forwardPE": 18.9,
+      "momentum6m": 18.7,
       "reasons": [
         "ROE 34.2%",
         "margem líquida 41.2%",
         "dívida/patrimônio 28",
-        "P/L 18.8"
+        "P/L 18.9"
       ],
       "sector": "Technology"
     }
